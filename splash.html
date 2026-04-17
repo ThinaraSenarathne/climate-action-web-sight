@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="4; url=home.html">
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpeg">
+    <title>Splash Screen</title>
+    <link rel="stylesheet" href="splashstyle.css">
+</head>
+<body>
+    <div class="splash-container">
+        <h1 class="splash-title">CLIMATE ACTION</h1>
+    
+        <div class="mission-box">
+            <h2>Mission</h2>
+            <p>"Our mission is to empower individuals, communities, and businesses with knowledge, resources, and actionable steps to combat climate change. Through education, advocacy, and innovation, we strive to create a sustainable future by promoting eco-friendly practices, supporting climate policies, and fostering a global movement for environmental resilience."</p>
+        </div>
+
+        <div class="members-box">
+            <h2>Group Members</h2>
+            <ul>
+                <li>K.M.G.N.Thinara Senarathne</li>
+                <li>H.K.S.Wijethunge</li>
+                <li>Heshani Ilangage</li>
+                <li>H.P.W.S.Geethma</li>
+            </ul>
+        </div>
+        
+        <!-- Animated Loader -->
+        <div class="loader"></div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            let loader = document.querySelector('.loader');
+
+            // Change loader size dynamically
+            loader.style.width = '80px';
+            loader.style.height = '80px';
+
+            // Change loader color dynamically
+            loader.style.borderTopColor = '#355E3B';  // green color
+
+            // Change loader speed dynamically
+            loader.style.animation = 'spin 4s linear infinite';  // Speed up the rotation
+        };
+    </script>
+</body>
+</html>

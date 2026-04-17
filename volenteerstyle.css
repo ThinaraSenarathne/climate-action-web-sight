@@ -1,0 +1,386 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+/* Scrollable Section (Vertical Scroll Inside) */
+.scrollable-section {
+    padding: 20px;
+    max-height: 400px; /* Limits height to enable scrolling */
+    overflow-y: auto; /* Enables vertical scrolling */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+/* Cards container (2 Cards per Row) */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 Cards per Row */
+    gap: 20px;
+    padding: 10px 0;
+}
+
+/* Card Styles */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.card-table th, .card-table td {
+    border: 1px solid #77DD77;
+    padding: 8px;
+    text-align: left;
+}
+
+.card-table th {
+    background-color: #D0F0C0;
+    color: #056608;
+    font-weight: bold;
+    width: 30%;
+}
+
+.card-table th i {
+    color: #006400;  /* Dark grey for visibility */
+    margin-right: 5px;  /* Space between icon and text */
+}
+
+.card-textbox {
+   background: #D0F0C0; /* Light background */
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #77DD77;
+    font-size: 14px;
+    color: #056608;
+    text-align: left;
+}
+.card button {
+    background: #228B22;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #01796F;
+}
+
+/* Filter Dropdown */
+.filter-dropdown {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Reviews & Feedback Sections */
+/* Rating Summary Styles */
+.rating-summary {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.rating-summary span.rating-status {
+    font-size: 1.4rem;
+    color: #28a745; /* Green color to indicate "Exceptional" */
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+.reviews-section, .feedback-section {
+    padding: 20px;
+}
+
+.reviews-container {
+    display: flex;
+    flex-direction: column; /* Use 'row' if you want them side by side */
+    gap: 15px;
+}
+
+
+.review-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease-in-out;
+}
+
+.review-card:hover {
+    transform: scale(1.02);
+}
+
+.review-card a {
+    color: #0077cc;
+    text-decoration: none;
+	font-weight: bold;
+}
+
+.review-card a:hover {
+    text-decoration: underline;
+}
+
+.reviewer i {
+    color: #555;  /* Dark grey for visibility */
+    margin-right: 5px;  /* Space between icon and text */
+    font-size: 18px; /* Adjust size */
+    vertical-align: middle; /* Align with text */
+}
+
+/* Feedback Form */
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.rating-options button {
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px;
+	border: none;
+	background: transparent;
+	transition: 0.3s;
+}
+
+.rating-options button:hover {
+    background: #77DD77; /* Light green */
+    border-radius: 50%;
+    transform: scale(1.1); /* Slightly enlarge */
+}
+
+
+/* Button Styles */
+button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+	transition: 0.3s;
+}
+
+.see-more {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 15px;
+    background-color: #228B22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.see-more:hover{
+	background-color: #01796F
+}
+
+.submit{
+	background: #28a745;
+	color: white;
+}
+
+.submit:hover{
+	background-color: #01796F;
+}
+
+.cancel {
+    background: #ccc;
+}
+
+.cancel:hover{
+	background: #999;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    .cards-container {
+        grid-template-columns: 1fr; /* Show 1 card per row on small screens */
+    }
+}
+
+/* ------------------ Header-Specific CSS (Scoped) ------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+  
+/* Scope the universal reset to the header only */
+.header * {
+  margin: 0;
+  padding: 0;
+  font-family: 'poppins', sans-serif;
+}
+
+.header {
+  width: 100%;
+  background-image: none;
+  position: relative;
+  background-color: #6a9131;
+}
+
+.header nav {
+  display: flex;
+  padding: 2% 6%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav img {
+  width: 150px;
+}
+
+.header .nav-links {
+  flex: 1;
+  text-align: right;
+}
+
+.header .nav-links ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+}
+
+.header .nav-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.header .nav-links ul li::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #eab806;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+
+.header .nav-links ul li:hover::after {
+  width: 100%;
+}
+
+.header .text-box {
+  width: 90%;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.header .text-box h1 {
+  font-size: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header .text-box p {
+  margin: 10px o 40px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.header nav .fa {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .header .nav-links {
+    position: absolute;
+    background: #eab806;
+    width: 200px;
+    top: 0;
+    right: -200px;
+    text-align: left;
+    z-index: 2;
+    transition: right 0.5s ease-in-out;
+  }
+
+  .header .nav-links ul {
+    padding: 30px;
+  }
+
+  .header nav .fa {
+    display: block;
+    color: #fff;
+    margin: 10px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+}
+
+
+/* ------------------ Footer-Specific CSS (Scoped) ------------------ */
+  /*------footer---------*/
+.footer {
+	width: 100%;
+    background-color: #000000;
+    text-align: center;
+    padding: 30px 0;
+}
+  
+.footer h4 {
+    margin-bottom: 25px;
+    color: #fff;
+    margin-top: 20px;
+    font-weight: 600;
+}
+  
+  .footer p {
+    color: #fff;
+  }
+  
+  .footer li {
+    display: inline-block;
+    margin-right: 15px; /* Increase spacing between links */
+    list-style: none; /* Remove bullet points */
+  }
+  
+  .footer li a {
+    text-decoration: none; /* Remove underline */
+    font-size: 1.2rem; /* Increase text size */
+    color: #ffffff; /* White text */
+    background: linear-gradient(45deg, #ff416c, #ff4b2b); /* Cool gradient */
+    padding: 10px 20px; /* Add padding for button effect */
+    border-radius: 8px; /* Rounded corners */
+    transition: 0.3s ease-in-out; /* Smooth hover effect */
+    display: inline-block; /* Ensures proper spacing */
+  }
+  
+  .footer li a:hover {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c); /* Reverse gradient on hover */
+    transform: scale(1.1); /* Slight zoom effect */
+  }
+
